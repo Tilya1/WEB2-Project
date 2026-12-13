@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Expense Tracker</h1>
+  <p class="total">Total spent: <b id="total">0 ₸</b></p>
+
+  <h2>Add expense</h2>
+
+  <form id="expense-form" novalidate>
+    <label>Title</label>
+    <input type="text" id="title">
+
+    <label>Amount</label>
+    <input type="number" id="amount">
+
+    <label>Category</label>
+    <select id="category">
+      <option value="">-- choose --</option>
+      <option value="rent">rent</option>
+      <option value="utilities">utilities</option>
+      <option value="mobile">mobile</option>
+      <option value="transport">transport</option>
+      <option value="food">food</option>
+      <option value="subscriptions">subscriptions</option>
+      <option value="sport">sport</option>
+      <option value="clothes">clothes</option>
+      <option value="charity">charity</option>
+      <option value="health">health</option>
+    </select>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Note</label>
+    <input type="text" id="note">
+
+    <label><input type="checkbox" id="isRecurring"> Every month</label>
+
+    <button type="submit">Add</button>
+    <p id="message"></p>
+  </form>
+
+  <h2>My expenses</h2>
+
+  <label>Filter by category:</label>
+  <select id="filter">
+    <option value="">all</option>
+    <option value="rent">rent</option>
+    <option value="utilities">utilities</option>
+    <option value="mobile">mobile</option>
+    <option value="transport">transport</option>
+    <option value="food">food</option>
+    <option value="subscriptions">subscriptions</option>
+    <option value="sport">sport</option>
+    <option value="clothes">clothes</option>
+    <option value="charity">charity</option>
+    <option value="health">health</option>
+  </select>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody id="expense-list"></tbody>
+  </table>
+
+  <script src="/app.js"></script>
+</body>
+</html>

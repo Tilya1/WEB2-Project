@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1",
+    "title": "Apartment rent",
+    "amount": 60000,
+    "category": "rent",
+    "date": "2026-12-01",
+    "note": "Monthly rent, shared flat with two roommates",
+    "isRecurring": true
+  },
+  {
+    "id": "2",
+    "title": "Utilities",
+    "amount": 10000,
+    "category": "utilities",
+    "date": "2026-12-01",
+    "note": "Electricity, water, heating, internet",
+    "isRecurring": true
+  },
+  {
+    "id": "3",
+    "title": "Mobile plan",
+    "amount": 4000,
+    "category": "mobile",
+    "date": "2026-12-02",
+    "note": "Monthly mobile internet and calls",
+    "isRecurring": true
+  },
+  {
+    "id": "4",
+    "title": "Bus card top-up",
+    "amount": 5000,
+    "category": "transport",
+    "date": "2026-12-02",
+    "note": "City buses to university and work",
+    "isRecurring": false
+  },
+  {
+    "id": "5",
+    "title": "Weekly groceries",
+    "amount": 8500,
+    "category": "food",
+    "date": "2026-12-03",
+    "note": "Chicken, rice, eggs, milk for the gym diet",
+    "isRecurring": false
+  },
+  {
+    "id": "6",
+    "title": "App subscriptions",
+    "amount": 13000,
+    "category": "subscriptions",
+    "date": "2026-12-03",
+    "note": "Study and work apps, music",
+    "isRecurring": true
+  },
+  {
+    "id": "7",
+    "title": "Lunch at university canteen",
+    "amount": 2200,
+    "category": "food",
+    "date": "2026-12-04",
+    "note": "Between practice lessons",
+    "isRecurring": false
+  },
+  {
+    "id": "8",
+    "title": "Gym membership",
+    "amount": 7500,
+    "category": "sport",
+    "date": "2026-12-05",
+    "note": "Monthly pass, goal: gain weight to 75 kg",
+    "isRecurring": true
+  },
+  {
+    "id": "9",
+    "title": "Winter jacket",
+    "amount": 20000,
+    "category": "clothes",
+    "date": "2026-12-06",
+    "note": "Warm jacket for Astana winter",
+    "isRecurring": false
+  },
+  {
+    "id": "10",
+    "title": "Groceries for the week",
+    "amount": 12000,
+    "category": "food",
+    "date": "2026-12-07",
+    "note": "Bought together with roommates",
+    "isRecurring": false
+  },
+  {
+    "id": "11",
+    "title": "Sadaqa",
+    "amount": 1000,
+    "category": "charity",
+    "date": "2026-12-08",
+    "note": "Helping a person in need",
+    "isRecurring": false
+  },
+  {
+    "id": "12",
+    "title": "Taxi to university",
+    "amount": 1800,
+    "category": "transport",
+    "date": "2026-12-09",
+    "note": "Was late for the first lesson",
+    "isRecurring": false
+  },
+  {
+    "id": "13",
+    "title": "Pharmacy",
+    "amount": 5000,
+    "category": "health",
+    "date": "2026-12-10",
+    "note": "Vitamins and cold medicine",
+    "isRecurring": false
+  },
+  {
+    "id": "14",
+    "title": "Haircut",
+    "amount": 4000,
+    "category": "health",
+    "date": "2026-12-01",
+    "note": "Barbershop Logovo",
+    "isRecurring": false
+  },
+  {
+    "id": "33b0fcd7-916f-45da-aa67-387af33efe5d",
+    "title": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "amount": 100,
+    "category": "food",
+    "date": "2026-12-11",
+    "note": "",
+    "isRecurring": false
+  },
+  {
+    "id": "a7041b91-78ca-470d-a6de-d85995c518f8",
+    "title": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "amount": 100,
+    "category": "food",
+    "date": "2026-12-11",
+    "note": "",
+    "isRecurring": false
+  },
+  {
+    "id": "d85a622a-5fa2-49ac-beed-791263b0240e",
+    "title": "Coffee",
+    "amount": 800,
+    "category": "food",
+    "date": "2026-12-11",
+    "note": "",
+    "isRecurring": false
+  },
+  {
+    "id": "37df6749-38fd-47ed-b5a8-fb84f6714e3d",
+    "title": "Shawarma",
+    "amount": 2200,
+    "category": "food",
+    "date": "2026-12-12",
+    "note": "",
+    "isRecurring": false
+  }
+]
